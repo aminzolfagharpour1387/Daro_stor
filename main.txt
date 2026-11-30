@@ -1,0 +1,17 @@
+let time = 2 * 24 * 60 * 60 + 14 * 60 * 60 + 35 * 60 + 48;
+
+setInterval(() => {
+    if (time <= 0) return;
+
+    time--;
+
+    let days = Math.floor(time / 86400);
+    let hours = Math.floor((time % 86400) / 3600);
+    let minutes = Math.floor((time % 3600) / 60);
+    let seconds = time % 60;
+
+    document.getElementById("days").textContent = days;
+    document.getElementById("hours").textContent = hours;
+    document.getElementById("minutes").textContent = minutes;
+    document.getElementById("seconds").textContent = seconds;
+}, 1000);
