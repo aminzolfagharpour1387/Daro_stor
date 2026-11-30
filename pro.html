@@ -18,12 +18,29 @@
 
 <body>
 
-    <header
-        class="border box-shadow text-white custom-width d-flex flex-row-reverse p-4 px-5 rounded-4 justify-content-between align-items-center flex-wrap backg-item">
-        <div class="">
-            <div class="d-flex justify-content-between gap-2  ">
 
-                <button class="border bg-white border-primary rounded-4 py-2 px-3 text-primary buttonHover">
+
+
+
+    <header
+        class="border box-shadow custom-width d-flex flex-wrap flex-row p-3 p-md-4 px-md-5 rounded-4 justify-content-between align-items-center gap-3 backg-item">
+        <div class="input-group rounded-4 overflow-hidden w-100 order-3 order-md-2 flex-grow-1">
+
+            <input type="search" placeholder="کالای مورد نظر خود را جستجو کنید..."
+                class="bg-color form-control radios-text-box border-0 text-primary">
+
+            <span class="radios-icone bg-color input-group-text border-0">
+                <i class="fa-solid fa-magnifying-glass text-primary"></i>
+            </span>
+
+        </div>
+
+
+        <!-- Buttons -->
+        <div class="order-2 order-md-3">
+            <div class="d-flex justify-content-between gap-2">
+
+                <button class="border bg-white border-primary rounded-4 py-2 px-3 text-primary buttonHover text-nowrap">
                     <i class="fa-solid fa-location-dot"></i>
                     <span>انتخاب شهر</span>
                 </button>
@@ -41,27 +58,22 @@
             </div>
         </div>
 
-        <div class="w-50 input-group rounded-4 overflow-hidden">
+        <!-- Search -->
+        <!-- Logo and Category -->
+        <div class="order-1">
+            <div class="d-flex align-items-center gap-2 flex-wrap">
+                <img src="image/logo.png" alt="" class="logo-img">
 
-            <input type="search" placeholder="کالای مورد نظر خود را جستجو کنید..."
-                class="bg-color form-control radios-text-box border-0 text-primary w-75">
-
-            <span class="radios-icone bg-color input-group-text border-0">
-                <i class="fa-solid fa-magnifying-glass text-primary"></i>
-            </span>
-
-        </div>
-
-        <div class=" ">
-            <img src="image/logo.png" alt="" class="logo-img">
-            <button class="buttonHover border-0 rounded-4 py-2 px-3 bg-primary text-white">
-                <i class="fa-solid fa-bars"></i>
-                <span>دسته بندی کالاها</span>
-            </button>
-
+                <button class="buttonHover border-0 rounded-4 py-2 px-3 bg-primary text-white text-nowrap">
+                    <i class="fa-solid fa-bars"></i>
+                    <span>دسته بندی کالاها</span>
+                </button>
+            </div>
         </div>
 
     </header>
+
+
 
     <div class="custom-width">
         <div class="d-flex gap-3 text-secondary mx-5 my-1 text-size">
@@ -507,7 +519,7 @@
         </div>
 
         <div class="w-100 d-flex flex-wrap justify-content-center align-items-start">
-            <div class="col-12 col-sm-12 col-lg-9 px-3">
+            <div class="col-12 col-sm-12 col-lg-9 px-3 ">
                 <div class="d-flex  flex-column justify-content-center align-items-start ">
                     <h2 class="fs-3 fw-bold after">معرفی محصول</h2>
                     <p class="text-secondary border-bottom py-2">
@@ -545,7 +557,7 @@
                     </p>
 
                     <h2 class="fs-3 fw-bold after my-2">برو شور ها</h2>
-                    <div class="store-carousel d-flex align-items-center gap-3">
+                    <div class="store-carousel d-flex align-items-center gap-3 border-bottom">
 
                         <button class="store-prev btn btn-primary rounded-circle">
                             <i class="fa-solid fa-chevron-right"></i>
@@ -595,7 +607,74 @@
                         </button>
 
                     </div>
+                    <div class="d-flex justify-content-center align-items-start flex-column w-100 my-3 py-3">
+                        <h3 class="fs-3 fw-bold after my-2">سوالات متداول</h3>
+
+                        <div class="accordion d-flex flex-column gap-3 w-100" id="faqAccordion">
+
+                            <div class="accordion-item border rounded-4 overflow-hidden shadow-sm qestion">
+                                <h2 class="accordion-header text-primary">
+                                    <button
+                                        class="accordion-button collapsed fw-bold p-4 bg-white text-dark shadow-none"
+                                        type="button" data-bs-toggle="collapse" data-bs-target="#answer1">
+                                        سؤال اول: چطور ثبت‌نام کنم؟
+                                    </button>
+                                </h2>
+
+                                <div id="answer1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body p-4 text-secondary lh-lg">
+                                        برای ثبت‌نام کافی است وارد صفحه ثبت‌نام شوید و اطلاعات خود را وارد کنید.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item border rounded-4 overflow-hidden shadow-sm">
+                                <h2 class="accordion-header">
+                                    <button
+                                        class="accordion-button collapsed fw-bold p-4 bg-white text-dark shadow-none"
+                                        type="button" data-bs-toggle="collapse" data-bs-target="#answer2">
+                                        سؤال دوم: چطور سفارش ثبت کنم؟
+                                    </button>
+                                </h2>
+
+                                <div id="answer2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body p-4 text-secondary lh-lg">
+                                        محصول موردنظر را انتخاب کنید و سپس آن را به سبد خرید اضافه کنید.
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
                 </div>
+
+                    <div class=" d-flex justify-content-center align-items-start flex-column">
+                        <h3 class="fs-3 fw-bold after my-2">دیدگاه</h3>
+                        <P class="mt-3">با نوشتن دیدگاه خود به دیگران مشاوره بدهید</P>
+
+                        <form action="" class="d-flex align-items-start  justify-content-center flex-column w-100">
+                            <label for="">نام و نام خانوادگی</label>
+                            <input type="text" name="" id="" class="rounded-3 border border-2 w-75">
+
+                            <label for="" class="mt-3">متن دیدگاه</label>
+                            <textarea class="rounded-3 border border-2 w-75" rows="5"></textarea>
+                            <div class="radio  d-flex justify-content-between align-items-center ">
+                                <input type="radio" name="form">
+                                <input type="radio" name="form">
+                                <input type="radio" name="form">
+                                <input type="radio" name="form">
+                                <input type="radio" name="form">
+                            </div>
+                            <div class="after-radio d-flex justify-content-between align-items-center">
+                                <p>خیلی بد</p>
+                                <p>بد</p>
+                                <p>معمولی</p>
+                                <p>خوب</p>
+                                <p>خیلی خوب</p>
+                            </div>
+                        </form>
+                    </div>
             </div>
             <div class="col-12 col-sm-12 col-lg-3 ">
                 <div
@@ -654,6 +733,8 @@
         </div>
         </div>
     </section>
+
+
 
 
     <footer class="w-100  p-4  box-shadow backg-item rounded-4">
@@ -747,13 +828,13 @@
         <div class="d-flex justify-content-between align-items-center ">
             تمامی حقوق محفوظ می باشد
             <span class="text-primary fs-3">
-               
+
                 <i class="fa-brands fa-instagram buttonHover "></i>
 
-               
+
                 <i class="fa-brands fa-telegram buttonHover "></i>
 
-               
+
                 <i class="fa-brands fa-whatsapp buttonHover "></i>
             </span>
         </div>
